@@ -1,4 +1,4 @@
-// This program performs the same logical operation using different gate sequences
+/// This program performs the same logical operation using different gate sequences
 /// # Steps
 /// Repeat the steps in resource estimation program for the DirectX gate sequence
 /// Record the resource-estimation results, including:
