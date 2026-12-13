@@ -1,6 +1,6 @@
 // This program performs the same logical operation using different gate sequences
 /// # Steps
-/// Repeat the steps in resource utilization program for the DirectX gate sequence
+/// Repeat the steps in resource estimation program for the DirectX gate sequence
 /// Record the resource-estimation results, including:
 /// Physical qubits: Runtime: rQOPS: T factory fraction:
 /// Replace Main with:
@@ -8,7 +8,7 @@
 /// operation Main() : Unit {
 ///     DecomposedX();
 /// }
-/// Repeat the steps in resource utilization program for the DecomposedX gate sequence
+/// Repeat the steps in resource estimation program for the DecomposedX gate sequence
 /// Record the resource-estimation results, including:
 /// Compare the two sets of recorded results.
 

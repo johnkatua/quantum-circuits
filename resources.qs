@@ -1,4 +1,4 @@
-// This programs estimates the resources for executing the circuit on a fault-tolerant quantum system.
+// This program estimates the resources for executing the circuit on a fault-tolerant quantum system.
 /// # Steps
 /// Select Estimate above the Main operation.
 /// When prompted to select the qubit parameters, select: qubit_gate_ns_e3
